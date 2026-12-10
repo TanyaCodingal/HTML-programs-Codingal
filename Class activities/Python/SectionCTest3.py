@@ -27,6 +27,7 @@ else:
 
 print("\n====================================================")
 print("-Grade list :",names)
+print("-Average marks :",avg)
 print("-Highest marks in the class :",high,"-",highScore,"marks")
 print("-Lowest marks in the class :",low,"-",lowScore,"marks")
 print("-Name of searched-up student :",name)
